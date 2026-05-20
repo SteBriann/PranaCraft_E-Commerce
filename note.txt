@@ -1,0 +1,21 @@
+Laravel 10
+Filament 3.X
+Tailwindcss 3.x
+Livewire 3
+Preline UI
+
+    // add item to cart
+
+    // remove item from cart
+
+    // add cart items to cookie
+
+    // clean cart items from cookie
+
+    // get all cart items from cookie
+
+    // increment item quantity
+
+    // decrement item quantity
+
+    // calculate grand total
